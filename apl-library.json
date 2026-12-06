@@ -1,0 +1,20 @@
+{
+  "name": "mozinfo",
+  "package": "mozinfo",
+  "version": "1.0.0",
+  "title": "مكتبة mozinfo — مكتبة mozinfo للغة APL للغة APL",
+  "description": "مكتبة mozinfo للغة APL. كلمات عربية للغة APL تلف حزمة mozinfo.",
+  "entry": "mozinfo_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mozinfo"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mozinfo"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mozinfo"
+}
