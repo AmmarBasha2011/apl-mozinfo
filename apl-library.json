@@ -3,7 +3,7 @@
  "package": "mozinfo",
  "version": "1.0.0",
  "title": "مكتبة mozinfo للغة APL",
- "description": "مكتبة mozinfo للغة APL. كلمات عربية للغة APL تلف حزمة mozinfo.",
+ "description": "جمع معلومات النظام لاختبارات موزيلا بأسماء عربية: إصدارات أندرويد وبيانات المنصّة.",
  "entry": "mozinfo_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
